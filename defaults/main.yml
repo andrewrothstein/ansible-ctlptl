@@ -1,8 +1,14 @@
 ---
 # defaults file for ctlptl
-ctlptl_ver: 0.8.5
-ctlptl_os: linux
-ctlptl_arch: x86_64
+ctlptl_ver: 0.9.6
+ctlptl_os_map:
+  Linux: linux
+  Darwin: mac
+  Windows: windows
+ctlptl_arch_map:
+  aarch64: arm64
+  arm64: arm64
+  x86_64: x86_64
 ctlptl_mirror: https://github.com/tilt-dev/ctlptl/releases/download
 ctlptl_parent_install_dir: /usr/local
 ctlptl_checksums:
@@ -30,3 +36,555 @@ ctlptl_checksums:
     linux.x86_64: sha256:2be5b70ec5a5cc232a895ff380a9864ac9c32e715a983caa810d67cb63dd8209
     # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.5/ctlptl.0.8.5.windows.x86_64.zip
     windows.x86_64: sha256:e369420630449299123af0906ed6ecb54953489e4144751b220b29996a1a17bf
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.6/checksums.txt
+  '0.8.6':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.6/ctlptl.0.8.6.mac.arm64.tar.gz
+    mac.arm64: sha256:778fe39cb04599833027dbcfc5d7800dace67788386c8796d32dc9996656abe2
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.6/ctlptl.0.8.6.mac.x86_64.tar.gz
+    mac.x86_64: sha256:c6a0ac2d2b9262f8ecf10cf5970b0e8f26a3197f8da8d0dec6eda28f012ceaa0
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.6/ctlptl.0.8.6.linux.arm64.tar.gz
+    linux.arm64: sha256:5fa3ec35022ff9e518ce66c7cf9a2b7ec12772d6e6afd8773f199feff3c8c627
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.6/ctlptl.0.8.6.linux.x86_64.tar.gz
+    linux.x86_64: sha256:61f7e161725bf6b2f11e22703a334aeb85c43aa2d80901bf3200de521d179396
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.6/ctlptl.0.8.6.windows.x86_64.zip
+    windows.x86_64: sha256:b6b992a049dd3572a29558d1ebbc9d20f05293b891f9e81495ddcc57134edfe8
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.7/checksums.txt
+  '0.8.7':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.7/ctlptl.0.8.7.mac.arm64.tar.gz
+    mac.arm64: sha256:2361474642e13b45eca7a22ac44a274ca876876c31fb3b1c3e40c9fe0e77a842
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.7/ctlptl.0.8.7.mac.x86_64.tar.gz
+    mac.x86_64: sha256:30a68529aee02098c539f6814d06bd94db287f032363641b0b3fbc5424937ccc
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.7/ctlptl.0.8.7.linux.arm64.tar.gz
+    linux.arm64: sha256:c668f67e93bda85e5050ea50cb043c912d7770453940aea36904fc029d87cf9b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.7/ctlptl.0.8.7.linux.x86_64.tar.gz
+    linux.x86_64: sha256:cad0232c2161d5f90788f695b5b3cc8a3d903b83a24dfd541188c5f13546a9e9
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.7/ctlptl.0.8.7.windows.x86_64.zip
+    windows.x86_64: sha256:2113e7fb6bba22bb36c3dbc31c7bf73383c699fae97b4d756f5f0dbd7088ea30
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.8/checksums.txt
+  '0.8.8':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.8/ctlptl.0.8.8.mac.arm64.tar.gz
+    mac.arm64: sha256:ebddeb61d0e85d872c3306f1cf8c53f12b4356e92a033d997ca11849e2f18c26
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.8/ctlptl.0.8.8.mac.x86_64.tar.gz
+    mac.x86_64: sha256:b355ebfe403e2b6446fa803d36f90d6628e856fd9d517227681320cf6dfcf27a
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.8/ctlptl.0.8.8.linux.arm64.tar.gz
+    linux.arm64: sha256:64378b3c9256e2a30e81858484223902244496ca61eb048c8b1923aca60bfde3
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.8/ctlptl.0.8.8.linux.x86_64.tar.gz
+    linux.x86_64: sha256:970c51e380e049967ae9a69e6b79584168b8278804bf64ac1b8d60a9d6241839
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.8/ctlptl.0.8.8.windows.x86_64.zip
+    windows.x86_64: sha256:aaad5dc8ab8d7c05511bb05d58e869b8c8fb953eba12c64a0d09872f2adac0e4
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.9/checksums.txt
+  '0.8.9':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.9/ctlptl.0.8.9.mac.arm64.tar.gz
+    mac.arm64: sha256:7fcb03057637385422119099e5e09d710cc8b29a6d5bba46643cfa3c33ccf78c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.9/ctlptl.0.8.9.mac.x86_64.tar.gz
+    mac.x86_64: sha256:9311ea0fa7e9235b19981006870610df582cc352fe72b6f41a05bf6bd6c97a4d
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.9/ctlptl.0.8.9.linux.arm64.tar.gz
+    linux.arm64: sha256:473033254925a6f37f924647c73162960427908f6827bb7563bf30981dba06a0
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.9/ctlptl.0.8.9.linux.x86_64.tar.gz
+    linux.x86_64: sha256:c8820214dbf40eb18824d750b88f1ea073b52cfbe7316376c46084186d1f0a29
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.9/ctlptl.0.8.9.windows.x86_64.zip
+    windows.x86_64: sha256:9dbe720d9f817fc99d746dcfba9352bcb2d827ec27d1985b71f81041c68f3d85
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.10/checksums.txt
+  '0.8.10':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.10/ctlptl.0.8.10.mac.arm64.tar.gz
+    mac.arm64: sha256:4bd0b2974ef8ffa8c1b55dc9d864d367acc3eb478df20e94e3f6994f030b4a5f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.10/ctlptl.0.8.10.mac.x86_64.tar.gz
+    mac.x86_64: sha256:94736c822bbebd3a2584d44b617857f89b0f3e0ea7382002f8b832686381e5d2
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.10/ctlptl.0.8.10.linux.arm64.tar.gz
+    linux.arm64: sha256:03274e062ee3045bbe4e91844ed9e0c2ba5969c8568b909904356859f1604f67
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.10/ctlptl.0.8.10.linux.x86_64.tar.gz
+    linux.x86_64: sha256:1736bb7c9595752f5fa379f188ab42d6ac0bc0015a103482f1b4dec0ac1cf690
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.10/ctlptl.0.8.10.windows.x86_64.zip
+    windows.x86_64: sha256:72e70c32cc90f5ab65451cc65cc6025d62cf5e445b6a7635154acc2862489971
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.11/checksums.txt
+  '0.8.11':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.11/ctlptl.0.8.11.mac.arm64.tar.gz
+    mac.arm64: sha256:e4893b3cc47f80e814c20e5c02a69f15612e7b74c80849b4f833e4d2bf2034ee
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.11/ctlptl.0.8.11.mac.x86_64.tar.gz
+    mac.x86_64: sha256:cabc62f109a1df659c0404daba589a67478b60b58d08b0569ab1d4917cde1a44
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.11/ctlptl.0.8.11.linux.arm64.tar.gz
+    linux.arm64: sha256:1f88b1c07106bebf33405c8e5aed28932bba0fb54b5f96882071a208b7340ae0
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.11/ctlptl.0.8.11.linux.x86_64.tar.gz
+    linux.x86_64: sha256:84ed936b0bdd92a56ec9bbafe7c50335941ddfa6055357d579431ff4f01881ec
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.11/ctlptl.0.8.11.windows.x86_64.zip
+    windows.x86_64: sha256:410ac393cc56fe357d82413c77021681c5317a6add8ee85ffccd0bb63166fd84
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.12/checksums.txt
+  '0.8.12':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.12/ctlptl.0.8.12.mac.arm64.tar.gz
+    mac.arm64: sha256:7de6ad8a4f12822a0e67c051d36a76cc85c8e62cde1ed1487c0683bd6aae6db3
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.12/ctlptl.0.8.12.mac.x86_64.tar.gz
+    mac.x86_64: sha256:b09e62c17e0d6c982095f2e104f3c4db1652db353c543d8ec6ba160825dda694
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.12/ctlptl.0.8.12.linux.arm64.tar.gz
+    linux.arm64: sha256:9d247c6a8a481d7a51127cd87ba1f2368adbca6037012f66344de087a6e001ca
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.12/ctlptl.0.8.12.linux.x86_64.tar.gz
+    linux.x86_64: sha256:a944b33491a1693b2fb485fcf9976e41c953c62b3a2853c8c9d13b01d64d2960
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.12/ctlptl.0.8.12.windows.x86_64.zip
+    windows.x86_64: sha256:9bc461f7998cd977c014a4f02caf521752efcd72cee40cd3796d8e4a4914f0a9
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.13/checksums.txt
+  '0.8.13':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.13/ctlptl.0.8.13.mac.arm64.tar.gz
+    mac.arm64: sha256:187c90d49667dcf967cdfd186f4f4dd0151f291b5b2f9c3435e0882c9cdd39a5
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.13/ctlptl.0.8.13.mac.x86_64.tar.gz
+    mac.x86_64: sha256:b46d324734e0e2d1baf726f440022484713376206c50aba9bc39e43bc03e73b3
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.13/ctlptl.0.8.13.linux.arm64.tar.gz
+    linux.arm64: sha256:401cb51cab1a0433c1a667bbc74c3f9373e5cfa6213a7397802bdad132aa06a6
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.13/ctlptl.0.8.13.linux.x86_64.tar.gz
+    linux.x86_64: sha256:a2d595f5d3c1fd48085389cfe1f55b26c56209f10e6b22c43158a84d0276fd1e
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.13/ctlptl.0.8.13.windows.x86_64.zip
+    windows.x86_64: sha256:dfa7db03e82c67041669f9df5aee67eefa4be7673a6d658c132970bc98601977
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.14/checksums.txt
+  '0.8.14':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.14/ctlptl.0.8.14.mac.arm64.tar.gz
+    mac.arm64: sha256:24e290bab5da7db7aea4fe66d2cb835629411b87aeec9d29c83fb48755093e86
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.14/ctlptl.0.8.14.mac.x86_64.tar.gz
+    mac.x86_64: sha256:3dd184ab4e302b54b8657be215a0ceb9e049924f05c090f4db5a42210cdba79f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.14/ctlptl.0.8.14.linux.arm64.tar.gz
+    linux.arm64: sha256:8c8b540e8822b2f2897009ec24b42beb5ac15415d1cbd954dc31ceabe3658b05
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.14/ctlptl.0.8.14.linux.x86_64.tar.gz
+    linux.x86_64: sha256:e3759b032910af6f66ae6a49ea588faab9937e027fe064e50b37b99dfbc04e25
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.14/ctlptl.0.8.14.windows.x86_64.zip
+    windows.x86_64: sha256:c665518367d7163eb9a54109957e6beff5c0fa5679942d9e19d08e9c70656109
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.15/checksums.txt
+  '0.8.15':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.15/ctlptl.0.8.15.mac.arm64.tar.gz
+    mac.arm64: sha256:1869eed487c18c9e47c00607193d4d29f8b0a38589e78ef7cf6c193ca7b77190
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.15/ctlptl.0.8.15.mac.x86_64.tar.gz
+    mac.x86_64: sha256:292a1ba3731ccc35ae46f741d77605f98c3a40c9e70d22b6a65486c5662fc90d
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.15/ctlptl.0.8.15.linux.arm64.tar.gz
+    linux.arm64: sha256:4c382bf0e828ddff011da93a5e0b7f80ca5cea8a63f41b0fe46e0c84965cb9e9
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.15/ctlptl.0.8.15.linux.x86_64.tar.gz
+    linux.x86_64: sha256:9bf19022b56a12bfbcd84da16aa0b4b0eea577e95ca04da91eaaedbd101199c5
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.15/ctlptl.0.8.15.windows.x86_64.zip
+    windows.x86_64: sha256:f81e74be0f97d2a7dff46545fe8978ea1fe4837d8fc90302af46b8858a868564
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.16/checksums.txt
+  '0.8.16':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.16/ctlptl.0.8.16.mac.arm64.tar.gz
+    mac.arm64: sha256:1257faeda135e47013f5bdf705a931091d6008f58658e2307d44752e9e34f86d
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.16/ctlptl.0.8.16.mac.x86_64.tar.gz
+    mac.x86_64: sha256:85254f873452f524cb56e7c84e4d267a3abafe3add5ec398299458dd75270762
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.16/ctlptl.0.8.16.linux.arm64.tar.gz
+    linux.arm64: sha256:3e4b6f9393bc7d231db47e8f16d9d9b1fbefbac22393993171f451fc6f2b2d19
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.16/ctlptl.0.8.16.linux.x86_64.tar.gz
+    linux.x86_64: sha256:04c6fb93475a34414e7b1b43100768cb1447604a4b1f4fb26b4f694fe5c6ada8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.16/ctlptl.0.8.16.windows.x86_64.zip
+    windows.x86_64: sha256:5e050d75183cceddcf689c1deedf1828225c29a13786b804718d873514fd4637
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.17/checksums.txt
+  '0.8.17':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.17/ctlptl.0.8.17.mac.arm64.tar.gz
+    mac.arm64: sha256:614e480ae40d7eb3a63cad010d4e82554bf10bfaa186f259b09eddea3b459335
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.17/ctlptl.0.8.17.mac.x86_64.tar.gz
+    mac.x86_64: sha256:3fa68d3004a1ce34ddeb4a5a84f212046d249b5f4fcc63a43984e632990f276b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.17/ctlptl.0.8.17.linux.arm64.tar.gz
+    linux.arm64: sha256:428f5019fe6c5b25c58310b9bdcf4f13ed701076f3437cbd52898af90f755fb6
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.17/ctlptl.0.8.17.linux.x86_64.tar.gz
+    linux.x86_64: sha256:1630b23b64780abb2231ae58810227355a9030404c5b6f3b857ad9b35da99918
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.17/ctlptl.0.8.17.windows.x86_64.zip
+    windows.x86_64: sha256:3407cef5ee9835a8981d1a91e5cd133bceecb4218e7fab56baa00e28374e0d7d
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.18/checksums.txt
+  '0.8.18':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.18/ctlptl.0.8.18.mac.arm64.tar.gz
+    mac.arm64: sha256:70366bc1510f4beb0cc3e5cb3360c492a47874ebeef0d2b1e99ee96358a2723b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.18/ctlptl.0.8.18.mac.x86_64.tar.gz
+    mac.x86_64: sha256:52e28a00def8db3bb1b6c728bb7711cfbb06aae3c6592ae263f1a433a2a74e0b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.18/ctlptl.0.8.18.linux.arm64.tar.gz
+    linux.arm64: sha256:8ee0a59f3249c3fca336a9805637d94e8aa2b898ee75091f47b4639c30c8b59d
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.18/ctlptl.0.8.18.linux.x86_64.tar.gz
+    linux.x86_64: sha256:c0a2b70483ede8a672642b4bdea9c01ba4fd1c28ae85a813873480392b51c48c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.18/ctlptl.0.8.18.windows.x86_64.zip
+    windows.x86_64: sha256:558146f4a300a2aa8bfd455f71047e85ec4958f6ea5a824621c21c6ee01089f6
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.19/checksums.txt
+  '0.8.19':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.19/ctlptl.0.8.19.mac.arm64.tar.gz
+    mac.arm64: sha256:1553fdbb06d697e3cf631c59c11f2b1c55252b9aa3fa364859b165aec885d274
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.19/ctlptl.0.8.19.mac.x86_64.tar.gz
+    mac.x86_64: sha256:e884ba3801c0e4a27b63dd44ae1a5a27488da7ac235fa69a154c98f94595687f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.19/ctlptl.0.8.19.linux.arm64.tar.gz
+    linux.arm64: sha256:6970ebd1375c6f8ecf0ed2db96e80fd4cf10cce656c1e8bf20aa709489443113
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.19/ctlptl.0.8.19.linux.x86_64.tar.gz
+    linux.x86_64: sha256:1256ce4b6daedf6cfaa1f21d0bfbde7d4faceefce650eb6728cd4baedfdd7ff4
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.19/ctlptl.0.8.19.windows.x86_64.zip
+    windows.x86_64: sha256:d67b617e80723739d02181341caa0082e8ef1786a834aab6947516df15fa6653
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.20/checksums.txt
+  '0.8.20':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.20/ctlptl.0.8.20.mac.arm64.tar.gz
+    mac.arm64: sha256:b8b0a5fe5d1f87caac3db32c7ed15b774755a7f445d724f358b9d2bccc7d07e9
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.20/ctlptl.0.8.20.mac.x86_64.tar.gz
+    mac.x86_64: sha256:53839d10cf8783540ec776fdf053f09e66949a2fc8bfd36457ea08790f8de915
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.20/ctlptl.0.8.20.linux.arm64.tar.gz
+    linux.arm64: sha256:40142d47e31ee720147d912535bdcb3f1da778ae1037f4aae02adfc4c4235daf
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.20/ctlptl.0.8.20.linux.x86_64.tar.gz
+    linux.x86_64: sha256:4775126b38be49672c157ad5cc05165be6387db3c3cc0a7dc419cbea2bfcea0a
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.20/ctlptl.0.8.20.windows.x86_64.zip
+    windows.x86_64: sha256:2aa9310c504b624e33e5bc02e71c1c689afa5fbaaf0b3b4c8c5c96425f0270fb
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.21/checksums.txt
+  '0.8.21':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.21/ctlptl.0.8.21.mac.arm64.tar.gz
+    mac.arm64: sha256:1d886307b61e450e9ae30435cfc17aaa1c085b9e2edd5e261c45ab12ae7f85be
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.21/ctlptl.0.8.21.mac.x86_64.tar.gz
+    mac.x86_64: sha256:4585587e8032170ae7bab8011875a6aef58566d19a8b89f438f8df3a831939b3
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.21/ctlptl.0.8.21.linux.arm64.tar.gz
+    linux.arm64: sha256:49b822daf0c7bf401adb74e7cf4331a6756daa654a3cdb6b243f886393a27bbb
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.21/ctlptl.0.8.21.linux.x86_64.tar.gz
+    linux.x86_64: sha256:59e17520783524ad6f6565921118ee0772232818ecfd1f293f063365a3293065
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.21/ctlptl.0.8.21.windows.x86_64.zip
+    windows.x86_64: sha256:fac91102b435e591c0e4629c652798de4f0e399a000eb920a3fe2c5c181355e8
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.22/checksums.txt
+  '0.8.22':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.22/ctlptl.0.8.22.mac.arm64.tar.gz
+    mac.arm64: sha256:32a00decd89627f77774313d6b5c41da6a72cc86f8c893a3ae27b92cbf45d0db
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.22/ctlptl.0.8.22.mac.x86_64.tar.gz
+    mac.x86_64: sha256:4ef8ff01cb9f43530e31010b07bfbdee926b1c6a731ba6825fbe418a1401c934
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.22/ctlptl.0.8.22.linux.arm64.tar.gz
+    linux.arm64: sha256:93d7bd3cd7cd7223b873a500330d0f73e79b3376334ca9ca432519cfcb6d6ae6
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.22/ctlptl.0.8.22.linux.x86_64.tar.gz
+    linux.x86_64: sha256:9ac84bd79af1bb8fde49a1642d0c224f5f7ed8bedc2dd8236a20adf9f1083b48
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.22/ctlptl.0.8.22.windows.x86_64.zip
+    windows.x86_64: sha256:322c95b4e505236d84fcf2b7171cf098e6a07773a91d10bc26d69fa8c3d0ea10
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.23/checksums.txt
+  '0.8.23':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.23/ctlptl.0.8.23.mac.arm64.tar.gz
+    mac.arm64: sha256:42462392e8cc22f18f0c1aa1c229dcaac6f4493fdcab66f3ab3ee9159493f319
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.23/ctlptl.0.8.23.mac.x86_64.tar.gz
+    mac.x86_64: sha256:e7876af372a8e25ddd3f112582ce930b391b25ac137832a2a0b4c2ee16222159
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.23/ctlptl.0.8.23.linux.arm64.tar.gz
+    linux.arm64: sha256:196e245e57b6f5f72d3873f476ef7cf0f175045e4de1b6f7da2a95d248297196
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.23/ctlptl.0.8.23.linux.x86_64.tar.gz
+    linux.x86_64: sha256:3ecc18e8d7ff25fbe99e768609b4e54a4b73d5d728e69cd7f156fbed30c2e458
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.23/ctlptl.0.8.23.windows.x86_64.zip
+    windows.x86_64: sha256:4ed0d0431f557bea0644774ade48f2f97c38bf583b68df06ba65d999c1558cd7
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.24/checksums.txt
+  '0.8.24':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.24/ctlptl.0.8.24.mac.arm64.tar.gz
+    mac.arm64: sha256:f746b40d7fb14a922fe31dd68260efc3d61fccaaf2fc1436ffa79d14ffb4cf20
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.24/ctlptl.0.8.24.mac.x86_64.tar.gz
+    mac.x86_64: sha256:5f8b1bbd195983762aed17f8be713b7b011477c6ded44e9305a6de2e73c24ace
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.24/ctlptl.0.8.24.linux.arm64.tar.gz
+    linux.arm64: sha256:e72d1137d6376efbc53d0ad31707febd0ee4aed46f6adfa35546211ca4a5f2bb
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.24/ctlptl.0.8.24.linux.x86_64.tar.gz
+    linux.x86_64: sha256:920341ec3659f740876deff6d3553581a0e9e19281feaca859011b5143add27d
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.24/ctlptl.0.8.24.windows.x86_64.zip
+    windows.x86_64: sha256:4e257452ae4eac48e8320107b625f56db5f107740d4afb1c5ad90d1d3b3b5e2b
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.25/checksums.txt
+  '0.8.25':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.25/ctlptl.0.8.25.mac.arm64.tar.gz
+    mac.arm64: sha256:f3f9332108cb272c34e9d062b3d4150d5c39fa3e051c0cfab2bd978ec04b13cc
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.25/ctlptl.0.8.25.mac.x86_64.tar.gz
+    mac.x86_64: sha256:b42fe4109f50a6016fe12f4d6491c0024157e1f8c287b94dc3961f664850d2d8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.25/ctlptl.0.8.25.linux.arm64.tar.gz
+    linux.arm64: sha256:0a4cdb2406673500f8de82c72797249add6b73a2fd617e5cdfa2e8972bff2ec3
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.25/ctlptl.0.8.25.linux.x86_64.tar.gz
+    linux.x86_64: sha256:2374c42d8a43d68e48875b996d58ebd2d169f39a1baa23595e4eb8fe7b9ae70e
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.25/ctlptl.0.8.25.windows.x86_64.zip
+    windows.x86_64: sha256:65d9112d9b547549b9be8e5cd7bf3d048028f8c4a1d99da983321cc4e8329631
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.26/checksums.txt
+  '0.8.26':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.26/ctlptl.0.8.26.mac.arm64.tar.gz
+    mac.arm64: sha256:8aaae821a4f6317689c48aa816d59ce4fd3b2d03d2afa4032144751f603e74d9
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.26/ctlptl.0.8.26.mac.x86_64.tar.gz
+    mac.x86_64: sha256:f6fdf6a6c90796bfa82cbadc0af895ee6f8db4f83a6fa9d56bc820b104d1f812
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.26/ctlptl.0.8.26.linux.arm64.tar.gz
+    linux.arm64: sha256:7d47f783a3a0a641d1ac3573b0d5a58bb51f1c007df9b2e1401d8254ddc54481
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.26/ctlptl.0.8.26.linux.x86_64.tar.gz
+    linux.x86_64: sha256:4e73cc96c6d754af2a4f01921f6600703430067430b665912e6f5000428ec6cc
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.26/ctlptl.0.8.26.windows.x86_64.zip
+    windows.x86_64: sha256:04bb1071a982d697ad2288b769a0a62678759c51a73913335d6283f443261752
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.27/checksums.txt
+  '0.8.27':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.27/ctlptl.0.8.27.mac.arm64.tar.gz
+    mac.arm64: sha256:85cf0350b079580a66cd5b1d3b832e518c5721287e1dac45894c289df061cc65
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.27/ctlptl.0.8.27.mac.x86_64.tar.gz
+    mac.x86_64: sha256:c4e64476775eaf3efd1fa48158d136777587c6924ec1b2d568859784b7298faf
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.27/ctlptl.0.8.27.linux.arm64.tar.gz
+    linux.arm64: sha256:6a6319f95c9a7f2af2c9052d410da4452a8f296966d1d9b98fccb6d185583b87
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.27/ctlptl.0.8.27.linux.x86_64.tar.gz
+    linux.x86_64: sha256:34f1596537bd357301337f5c376ea49704d09aad242d1f2333b8aa01d82ec045
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.27/ctlptl.0.8.27.windows.x86_64.zip
+    windows.x86_64: sha256:1a5d7ab30edbb91d0ec0cb564cb31e9696548dd6e179b6f166b660daf2baa8f6
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.28/checksums.txt
+  '0.8.28':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.28/ctlptl.0.8.28.mac.arm64.tar.gz
+    mac.arm64: sha256:04766341c4b8e063f5a827fc37f907650cdfaf9a116c0077b0c914026a61f3b8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.28/ctlptl.0.8.28.mac.x86_64.tar.gz
+    mac.x86_64: sha256:9f2010f11d47629d48db97f692540a87f62c3ecfd612873abd3351fe2ddaa085
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.28/ctlptl.0.8.28.linux.arm64.tar.gz
+    linux.arm64: sha256:0130517014aeca0ccf5bad417277f3b48ed2afd28795ba189d4a3ae2a6bd9974
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.28/ctlptl.0.8.28.linux.x86_64.tar.gz
+    linux.x86_64: sha256:98a55d8bfd61ab95b72e2e81d21e540d704065ce90d7972cd4ed8600dd091905
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.28/ctlptl.0.8.28.windows.x86_64.zip
+    windows.x86_64: sha256:4df66144db26ec85b73df12503780968be3a670c1fae376d1ec3ca73e6ab0b51
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.29/checksums.txt
+  '0.8.29':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.29/ctlptl.0.8.29.mac.arm64.tar.gz
+    mac.arm64: sha256:b472f2baf21ddae622ce084622794b05f91b28148e660da013611ae48a22d60c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.29/ctlptl.0.8.29.mac.x86_64.tar.gz
+    mac.x86_64: sha256:c36067917d61129cc7354955327d1aaa800bb37885e5a71f36656cefca170aaa
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.29/ctlptl.0.8.29.linux.arm64.tar.gz
+    linux.arm64: sha256:eba82770d32639ff77d9ef90aedd8f90f4a00fcffd3c6a711b9c81052cc9735e
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.29/ctlptl.0.8.29.linux.x86_64.tar.gz
+    linux.x86_64: sha256:37872b5c6c053d233009f6b77c43c5e9d6f0486ef73ade66e6f9e5259b9ca483
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.29/ctlptl.0.8.29.windows.x86_64.zip
+    windows.x86_64: sha256:da02f7da55f8880c2a587120479f634ec4ba4eadcab75926a4fcb346f2ea6539
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.30/checksums.txt
+  '0.8.30':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.30/ctlptl.0.8.30.mac.arm64.tar.gz
+    mac.arm64: sha256:1f23786bf25ef0f3f0c33f4123f29c41b653f4cd57f89966a7278a4389121d48
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.30/ctlptl.0.8.30.mac.x86_64.tar.gz
+    mac.x86_64: sha256:0ec7c1c8149c6b09ad33ee14c9f3f0b400a84af798acbe84572af099698bdf4d
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.30/ctlptl.0.8.30.linux.arm64.tar.gz
+    linux.arm64: sha256:71bd18b02964a07e571464171197de19c3769b078450124f0b9f39593607a6b8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.30/ctlptl.0.8.30.linux.x86_64.tar.gz
+    linux.x86_64: sha256:36af4166bb52e10e3475450bf82811507ccb26ad43e5d31df900d5fa209519f8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.30/ctlptl.0.8.30.windows.x86_64.zip
+    windows.x86_64: sha256:c5c01e6ec43f314c5a74697c7d16fed4b3462bd9f541d6bba4be36091364780c
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.31/checksums.txt
+  '0.8.31':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.31/ctlptl.0.8.31.mac.arm64.tar.gz
+    mac.arm64: sha256:19fa9cafa71a482cf7d7c1b5a4517791c5365d7998a959361bcd0523c609b087
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.31/ctlptl.0.8.31.mac.x86_64.tar.gz
+    mac.x86_64: sha256:cad0248e3b78ce3db9286c72167b58b6747bbb903704139b0ab40cb9097d1abd
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.31/ctlptl.0.8.31.linux.arm64.tar.gz
+    linux.arm64: sha256:bf8ad10272a1578688ebdd4d06f873fce569ef9b04bca07cdd022255b18b5f39
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.31/ctlptl.0.8.31.linux.x86_64.tar.gz
+    linux.x86_64: sha256:ce104f4db1d7935130a07a6c5868c9804ec4b1247b88d71863375512d79d0616
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.31/ctlptl.0.8.31.windows.x86_64.zip
+    windows.x86_64: sha256:6c88b07b94f2994fa36e3add41a119bdbf5948a52be1224f7a90e28c8413fd3e
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.32/checksums.txt
+  '0.8.32':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.32/ctlptl.0.8.32.mac.arm64.tar.gz
+    mac.arm64: sha256:5ce082209885d80dab27e815c5816c546c0c89221349dc86628401711eaee646
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.32/ctlptl.0.8.32.mac.x86_64.tar.gz
+    mac.x86_64: sha256:6aba56e02b08a5a50311bea48d0ac45aba34f41a571b48146585eff68605e484
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.32/ctlptl.0.8.32.linux.arm64.tar.gz
+    linux.arm64: sha256:d341637fe2b0d553fc8d2648ba730df10f7b76fe5580bee63de367f6e3da342f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.32/ctlptl.0.8.32.linux.x86_64.tar.gz
+    linux.x86_64: sha256:31a7890437ffac52a48672784df3c8249142770c95ba68da21963c40eb49be69
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.32/ctlptl.0.8.32.windows.x86_64.zip
+    windows.x86_64: sha256:8a4a1eaf4c7fd7d9f6f9286f268547cccf662042452d9bbffb1f6da7e9627c82
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.33/checksums.txt
+  '0.8.33':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.33/ctlptl.0.8.33.mac.arm64.tar.gz
+    mac.arm64: sha256:13250605aad130252f447e456364ccf59efda4fdeae58259bca030fe25e44960
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.33/ctlptl.0.8.33.mac.x86_64.tar.gz
+    mac.x86_64: sha256:26ca3608b16f920c7471e2b823cbff9e2200b136975ce8af49fe1ddbcbdfc668
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.33/ctlptl.0.8.33.linux.arm64.tar.gz
+    linux.arm64: sha256:352cf8b08869a44f079cf41cca98e58088fdb8c737e91eb0eba2e2570853d269
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.33/ctlptl.0.8.33.linux.x86_64.tar.gz
+    linux.x86_64: sha256:b3cd7ac88bf2a061073e4a59a6c4dbc296762433212207f475b6a7f5e4038971
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.33/ctlptl.0.8.33.windows.x86_64.zip
+    windows.x86_64: sha256:a5fe424299c80ff92a06ef46f245b97e6324f2c47c18adde34f57b2f223ec104
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.34/checksums.txt
+  '0.8.34':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.34/ctlptl.0.8.34.mac.arm64.tar.gz
+    mac.arm64: sha256:681c979c48f7fcc5668bebd1146788c0bcfd3a1413a58bd18a4c3678a3215f15
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.34/ctlptl.0.8.34.mac.x86_64.tar.gz
+    mac.x86_64: sha256:cf11995cb5e8cf7675bf71f1bb8b1dfafdd0f503535db976293dc34d790b9f63
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.34/ctlptl.0.8.34.linux.arm64.tar.gz
+    linux.arm64: sha256:f11b30569ef2a9c97ba5962d0f7b75ba9140d67eb57326313011455b37dbb155
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.34/ctlptl.0.8.34.linux.x86_64.tar.gz
+    linux.x86_64: sha256:b3ae9cc1790d55049cc6f839b67d99a459c531e266f77d5c9699dadc9f440ff8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.34/ctlptl.0.8.34.windows.x86_64.zip
+    windows.x86_64: sha256:3f9b3f2692438a8b65c76a2025adb5e3629386235e56ea107f20cf32d8642b5c
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.35/checksums.txt
+  '0.8.35':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.35/ctlptl.0.8.35.mac.arm64.tar.gz
+    mac.arm64: sha256:121c4d852805163786510239d086d26c2476c8714903132d27e56f9b1d70a25b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.35/ctlptl.0.8.35.mac.x86_64.tar.gz
+    mac.x86_64: sha256:13f4caef77f5fbb60f96ba9b0d1f8a261b5db48b986137b1926017b0604241fa
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.35/ctlptl.0.8.35.linux.arm64.tar.gz
+    linux.arm64: sha256:c5392a689d3aea5a661ab5fb83df66465926709cd1f86f184fdae0608aaef769
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.35/ctlptl.0.8.35.linux.x86_64.tar.gz
+    linux.x86_64: sha256:bad92b89712ad575c124b3efa00130bb1934dea953cb640276f89c123b5ef67c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.35/ctlptl.0.8.35.windows.x86_64.zip
+    windows.x86_64: sha256:980c7fcee587f4bb9538347aba15f37f3e065d64e2504141d347289335c60027
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.36/checksums.txt
+  '0.8.36':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.36/ctlptl.0.8.36.mac.arm64.tar.gz
+    mac.arm64: sha256:df81dd37e7dfcfcc4d56d3bb923db697926158d69be79dea272974832e66fe4f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.36/ctlptl.0.8.36.mac.x86_64.tar.gz
+    mac.x86_64: sha256:0c5de09f34db741ac01aa6b68e42fcf0b0fb6266750123574468d69ab7e1b604
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.36/ctlptl.0.8.36.linux.arm64.tar.gz
+    linux.arm64: sha256:229714cb19d4840cad0172279d87e789989a6a097bd235366c3a22e22072855a
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.36/ctlptl.0.8.36.linux.x86_64.tar.gz
+    linux.x86_64: sha256:0f4994951d922452fc8bfeb0e4953b092383ad1fdb102053a722bac0cafd2d8f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.36/ctlptl.0.8.36.windows.x86_64.zip
+    windows.x86_64: sha256:5b46c9e7c39f71ca72669c6a19e5417063262c541575495ad2e7f5762c7b76b4
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.37/checksums.txt
+  '0.8.37':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.37/ctlptl.0.8.37.mac.arm64.tar.gz
+    mac.arm64: sha256:88e6f0621f206a2cc9c7f31f089f68b0cb9be787356a36ce12a763e43465beb4
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.37/ctlptl.0.8.37.mac.x86_64.tar.gz
+    mac.x86_64: sha256:4c8c553338f31079e004907204d97f08f67941e2dbe389b4f2b493556fb6b8d7
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.37/ctlptl.0.8.37.linux.arm64.tar.gz
+    linux.arm64: sha256:224375e0bb94713bbe49fef8b83f2c49bde1eb2c9318938a940622dedb55f101
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.37/ctlptl.0.8.37.linux.x86_64.tar.gz
+    linux.x86_64: sha256:108f4ff44a7649d90f9606acca7f09e832bcd9ba6bd225c8d09f603d90e89e96
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.37/ctlptl.0.8.37.windows.x86_64.zip
+    windows.x86_64: sha256:b9f7cad2c581e526812398b5bf2467840daccdc14e38148de51aaceaae50ff71
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.38/checksums.txt
+  '0.8.38':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.38/ctlptl.0.8.38.mac.arm64.tar.gz
+    mac.arm64: sha256:ae05d9e7444dc6134a0e706cd5caae2d5ed08a1d1e819fd5c7ccdf4412a54a8b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.38/ctlptl.0.8.38.mac.x86_64.tar.gz
+    mac.x86_64: sha256:1caa2c379a6b0795090ea6badf68966440ae441f4c031c4d5fc271378eaac7d6
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.38/ctlptl.0.8.38.linux.arm64.tar.gz
+    linux.arm64: sha256:8bf4fb3568e614a3f58629e4230f7ca8f47e9bcbc10816fe08452ca5db9e5c4e
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.38/ctlptl.0.8.38.linux.x86_64.tar.gz
+    linux.x86_64: sha256:a407a14919b37396d42bbd20e4c0cc3b3a00ed3837240f3540da8ce6ddc33803
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.38/ctlptl.0.8.38.windows.x86_64.zip
+    windows.x86_64: sha256:c6fe451af3cb2057d40fb66438bdf2a5ade3fb8ecf2d0c5cccde095fc345106f
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.39/checksums.txt
+  '0.8.39':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.39/ctlptl.0.8.39.mac.arm64.tar.gz
+    mac.arm64: sha256:1a686d0d036d6bd78293f7c656c80df7953dcea46f3d17f85bcd1f9241109229
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.39/ctlptl.0.8.39.mac.x86_64.tar.gz
+    mac.x86_64: sha256:476dd70575ea68a5e484d9d60f7370a02fd5c8f899434f2125a211289e563507
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.39/ctlptl.0.8.39.linux.arm64.tar.gz
+    linux.arm64: sha256:1e9ffdd6f873db11070b73262620de4f3dbf4fe1786aec42db2776be7c043ef5
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.39/ctlptl.0.8.39.linux.x86_64.tar.gz
+    linux.x86_64: sha256:91d603dad09f392e99e527dd380044d120d5f3c2fb5765a28213bfeda76814c8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.39/ctlptl.0.8.39.windows.x86_64.zip
+    windows.x86_64: sha256:c6291287ee4f674dd2042b89d2e6a44cc6964dcd3d89416f5a873baa50ece39b
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.40/checksums.txt
+  '0.8.40':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.40/ctlptl.0.8.40.mac.arm64.tar.gz
+    mac.arm64: sha256:8ddaf75e4a867e32a841f632df7be1c873637c109877bfd3994880a60dda0367
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.40/ctlptl.0.8.40.mac.x86_64.tar.gz
+    mac.x86_64: sha256:df6a287d7577913afcbd8dcc08dbfd9bd3af53c70d1b0339c044c06af45edfa2
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.40/ctlptl.0.8.40.linux.arm64.tar.gz
+    linux.arm64: sha256:da50985b396671f4094237b64c6c8e811b84f2b9d6855c0297846816b558d13b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.40/ctlptl.0.8.40.linux.x86_64.tar.gz
+    linux.x86_64: sha256:e62965ea159e512d47971d8558c1db28cd4414c0d65488b0825984ed521eb4e8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.40/ctlptl.0.8.40.windows.x86_64.zip
+    windows.x86_64: sha256:7dc0de3aa9d8997039829a680ee9bda56ddc193699f5c96a4e0bf229e66ccab2
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.41/checksums.txt
+  '0.8.41':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.41/ctlptl.0.8.41.mac.arm64.tar.gz
+    mac.arm64: sha256:df5b43f237debd0b012bfb7f1eeeeaf705cdc1a1fc5717faa36e720566af157c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.41/ctlptl.0.8.41.mac.x86_64.tar.gz
+    mac.x86_64: sha256:bf83572ee6c7ceb866ca6257eb9126aba6ec1a8559318868322773aa913cbd88
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.41/ctlptl.0.8.41.linux.arm64.tar.gz
+    linux.arm64: sha256:34aa61986495c722ba241af71bbcc81dbbb5f9e42b4ea1938dc44a6060b22b8b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.41/ctlptl.0.8.41.linux.x86_64.tar.gz
+    linux.x86_64: sha256:614154405dd5085c773d82c5943ad295a4926bcbb8b9361cf42570392e319c8f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.41/ctlptl.0.8.41.windows.x86_64.zip
+    windows.x86_64: sha256:1bdf8aa19943697b57d5545b9cd8699194cd12987067298fd99374b11cdc289f
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.42/checksums.txt
+  '0.8.42':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.42/ctlptl.0.8.42.mac.arm64.tar.gz
+    mac.arm64: sha256:51aecf5534d8448360a6f99799c73f4ae7148c1d9dc1e02fbdfd988438d631e0
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.42/ctlptl.0.8.42.mac.x86_64.tar.gz
+    mac.x86_64: sha256:feacc23a842b3533fac86ce82c3590be81a6a83a1d4212bea6616b950d99b984
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.42/ctlptl.0.8.42.linux.arm64.tar.gz
+    linux.arm64: sha256:cdef889a2b7c50ba70184e02657aa3dabc344ed1847b310d47197860797c34ea
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.42/ctlptl.0.8.42.linux.x86_64.tar.gz
+    linux.x86_64: sha256:fd0650d380ed1789110ce3884aa0f254ff1c15376770ecb5861d2f79155c7c02
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.42/ctlptl.0.8.42.windows.x86_64.zip
+    windows.x86_64: sha256:f6a0adf100e7c1bf5f81775c1fda85c6a5456ad1d3c217eb3a61f9c59c34d110
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.43/checksums.txt
+  '0.8.43':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.43/ctlptl.0.8.43.mac.arm64.tar.gz
+    mac.arm64: sha256:a599c509af14f45a3a415efede272df9d716da2c64b00742790cb4f53e2e7e8c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.43/ctlptl.0.8.43.mac.x86_64.tar.gz
+    mac.x86_64: sha256:72981b2c5352fe465afa575e233b9d84bc6d83e937505d75d56ca4d7d87d720d
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.43/ctlptl.0.8.43.linux.arm64.tar.gz
+    linux.arm64: sha256:60db09345e760fceef77d8d51129a9a211c34309b695bc526f206980fcc76a4c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.43/ctlptl.0.8.43.linux.x86_64.tar.gz
+    linux.x86_64: sha256:46c7b0c53213a141ef0bae8838d50ad35461406b0e884a8b1387ed12a9e5da95
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.43/ctlptl.0.8.43.windows.x86_64.zip
+    windows.x86_64: sha256:7a657966e8ccac36f410174b61db961610757324a59aaaee29894eeace41529d
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.44/checksums.txt
+  '0.8.44':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.44/ctlptl.0.8.44.mac.arm64.tar.gz
+    mac.arm64: sha256:22d5cbdcc7b1eb8fbeaf7981920b3ce8b55a15a25fab28ad4a7987be70db519f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.44/ctlptl.0.8.44.mac.x86_64.tar.gz
+    mac.x86_64: sha256:b87c0a8506ffdb70324dbfb9b577ed976ac0b10c13bcd17199d086ec4c686fe8
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.44/ctlptl.0.8.44.linux.arm64.tar.gz
+    linux.arm64: sha256:4f2161f4bcaf40893fda288f9617c14b0da05981230b852262a4857a0d79bdc6
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.44/ctlptl.0.8.44.linux.x86_64.tar.gz
+    linux.x86_64: sha256:f093e77047e3ba842270c88d747cf831a0299430d1bb4f4672d0247280584db2
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.8.44/ctlptl.0.8.44.windows.x86_64.zip
+    windows.x86_64: sha256:16fd6ce79929af5aff19228b73bd39a66eb9e1a3995c7e6500805c270448d91b
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.0/checksums.txt
+  '0.9.0':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.0/ctlptl.0.9.0.mac.arm64.tar.gz
+    mac.arm64: sha256:fe63e244a6398a3e34791735efe15ae0ea3fdd681252ce24590045ed91023543
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.0/ctlptl.0.9.0.mac.x86_64.tar.gz
+    mac.x86_64: sha256:0765a2089fec4b1319acbb801515a71ac1de651ef3945aa22fd4947fb8f0a19c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.0/ctlptl.0.9.0.linux.arm64.tar.gz
+    linux.arm64: sha256:77813732235df15bb1749eb09b128aad439d43e1998756c62dc159535a3032da
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.0/ctlptl.0.9.0.linux.x86_64.tar.gz
+    linux.x86_64: sha256:7a61ca793eb09ae573d94b0aac37fb2d6271516973020b3bedd6dd936788f6d2
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.0/ctlptl.0.9.0.windows.x86_64.zip
+    windows.x86_64: sha256:86fc79ef19b3cb0b1336b84129102a142fc02f6ef359bdb6cedc67b4e3d4ae13
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.1/checksums.txt
+  '0.9.1':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.1/ctlptl.0.9.1.mac.arm64.tar.gz
+    mac.arm64: sha256:db3b6d5800b1be101dd32fe2b382ec47a7b50797b03df8fb774b0248e89a17af
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.1/ctlptl.0.9.1.mac.x86_64.tar.gz
+    mac.x86_64: sha256:dfcede2d5836c79f819dd985194396e7584378db8d9f24d60cf5d3d3a7230b85
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.1/ctlptl.0.9.1.linux.arm64.tar.gz
+    linux.arm64: sha256:2029bbe6e8fedf42f73e7aba82687d72b9885abb193f77a2c8f2199fe9c29e99
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.1/ctlptl.0.9.1.linux.x86_64.tar.gz
+    linux.x86_64: sha256:67a3cceb614cd207c23cd40ac2ef30be84f5f424490f094d8e0acfda03f1cb2c
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.1/ctlptl.0.9.1.windows.x86_64.zip
+    windows.x86_64: sha256:75ab6f8684f6ca46e6eaa0e262224e38a0b2517b5aba54605e19b266246e7a66
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.2/checksums.txt
+  '0.9.2':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.2/ctlptl.0.9.2.mac.arm64.tar.gz
+    mac.arm64: sha256:24b0ad47913a097c75085ba99875056ced72c25e94097b868306b463c8a7ef8a
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.2/ctlptl.0.9.2.mac.x86_64.tar.gz
+    mac.x86_64: sha256:20a50dd51454be4fdfb6041ab73b150033eb40e7dc7206f7541ec091158dfe4b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.2/ctlptl.0.9.2.linux.arm64.tar.gz
+    linux.arm64: sha256:873436df179abf67caafbe4b6f0c5dc74861cc872f9b507bed6c2edca773058b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.2/ctlptl.0.9.2.linux.x86_64.tar.gz
+    linux.x86_64: sha256:7f3e996d1ccb81a64acb475500b497a2586f0f41e926461c924b8194c668e874
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.2/ctlptl.0.9.2.windows.x86_64.zip
+    windows.x86_64: sha256:40d67c40077507c296f04b1cbac7920bfaef94863b177d865bd9173277734a2f
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.3/checksums.txt
+  '0.9.3':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.3/ctlptl.0.9.3.mac.arm64.tar.gz
+    mac.arm64: sha256:ca047959bdad2cdc225879b26ae1b4be6c608053712587f1f5a53bb4cbd79f32
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.3/ctlptl.0.9.3.mac.x86_64.tar.gz
+    mac.x86_64: sha256:68761b8768b4cddb849790ca320a3e99e2b470af86e1828392966944cdeaed74
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.3/ctlptl.0.9.3.linux.arm64.tar.gz
+    linux.arm64: sha256:0361e76d6bdf55b58d8f8a6115d5fec5f74d0e375cac35fdef4cbd8b49c541a1
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.3/ctlptl.0.9.3.linux.x86_64.tar.gz
+    linux.x86_64: sha256:c5130e27e367750f7d813558720921391233c98f35d6c3221793890b872769db
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.3/ctlptl.0.9.3.windows.x86_64.zip
+    windows.x86_64: sha256:846c019df0437ab2565c416d22bd4557f805ffff26f924ce3bd63c731b36270e
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.4/checksums.txt
+  '0.9.4':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.4/ctlptl.0.9.4.mac.arm64.tar.gz
+    mac.arm64: sha256:5dd227ed5e29e110b1a887e3cadbf8db29514c9447d6e128e9d59f3cfb39490b
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.4/ctlptl.0.9.4.mac.x86_64.tar.gz
+    mac.x86_64: sha256:2596555a136a5feabd32dd6d1569bdee3c9a85cdf84904f60cd4c37e97227fac
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.4/ctlptl.0.9.4.linux.arm64.tar.gz
+    linux.arm64: sha256:2f079d3a80feac892b83c5fd842445d879ddc6b0e640021cf5ff604e21337050
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.4/ctlptl.0.9.4.linux.x86_64.tar.gz
+    linux.x86_64: sha256:c63a1ec28e60bc3faf6becb76f53355c5cf5e0143dafdd27ad85db5584fa6b1e
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.4/ctlptl.0.9.4.windows.x86_64.zip
+    windows.x86_64: sha256:9466dc695322ccf28dbe8b0683cf3afa924eebd3ea1e7d30fe128aa0d35ab520
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.5/checksums.txt
+  '0.9.5':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.5/ctlptl.0.9.5.mac.arm64.tar.gz
+    mac.arm64: sha256:58261c33d32407ccbb69ca8445cc9d014e399e585f966fdd833ccee3b304751a
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.5/ctlptl.0.9.5.mac.x86_64.tar.gz
+    mac.x86_64: sha256:d26b3fb661412b84c69d5ce2a740e1fd380d91730e3ee54b36a7268d20ed8c60
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.5/ctlptl.0.9.5.linux.arm64.tar.gz
+    linux.arm64: sha256:6096babbc4a7998fd3d2d8fee9c7a51efc2435e22e7a8dc990bb815587d03704
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.5/ctlptl.0.9.5.linux.x86_64.tar.gz
+    linux.x86_64: sha256:cf5f0f918c34de069047706448d825015843beb1a829ec3ab2d3b81f6e309d18
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.5/ctlptl.0.9.5.windows.x86_64.zip
+    windows.x86_64: sha256:12663e6fdc94aca4452b0b4c1a2c85f3782b73a57230f9cf7a0ffb196ec54f09
+  # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/checksums.txt
+  '0.9.6':
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.mac.arm64.tar.gz
+    mac.arm64: sha256:6ef761e27f68e002279054a4f9536887ccb94b118faee7bcf41bc905691ed2a3
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.mac.x86_64.tar.gz
+    mac.x86_64: sha256:3b0eee55ab60add887e44dcbd241594b61552cff89ea04cce7ee40e1fc586515
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.linux.arm64.tar.gz
+    linux.arm64: sha256:6817485bee0be90889d5acf56920dcc890d8fbec31477f7a97353e08b86db8ac
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.linux.x86_64.tar.gz
+    linux.x86_64: sha256:a83ad620d04a526fd4186adfab9e757e8d59b9becf9b1244a9416dfaabec610f
+    # https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.windows.x86_64.zip
+    windows.x86_64: sha256:de70f0a6eaf0b3b1e02f4b4fff6980ccc03631ee300ee9f5dd137fa4d3e49fe6
